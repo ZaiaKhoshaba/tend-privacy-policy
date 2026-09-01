@@ -31,11 +31,6 @@
       border-bottom: 1px solid #e4e7ef;
     }
 
-    .logo {
-      font-size: 36px;
-      margin-bottom: 12px;
-    }
-
     h1 {
       font-size: 28px;
       font-weight: 800;
@@ -95,6 +90,32 @@
       font-weight: 500;
     }
 
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 18px;
+      font-size: 14px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid #e4e7ef;
+      color: #374151;
+      vertical-align: top;
+    }
+
+    th {
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #6b7280;
+      font-weight: 700;
+      background: #f9fafb;
+    }
+
+    .table-wrap { overflow-x: auto; }
+
     footer {
       text-align: center;
       margin-top: 48px;
@@ -117,112 +138,173 @@
 
     <header>
       <h1>Privacy Policy</h1>
-      <p class="meta">Tend &nbsp;·&nbsp; Last updated: 28 April 2025</p>
+      <p class="meta">Tend &nbsp;·&nbsp; Last updated: 1 September 2026</p>
     </header>
 
     <div class="highlight">
-      <p>The short version: Tend stores your budget data on your device only. We do not sell, share, or transmit your personal financial information to anyone.</p>
+      <p>The short version: your budget is stored in an encrypted database in Australia. Bank data is read only when you ask for it, shown to you, and never written to our database. We never sell or share your financial information.</p>
     </div>
 
-    <h2>1. Who We Are</h2>
+    <h2>1. Who we are</h2>
     <p>
-      Tend is a personal envelope-budgeting app ("we", "us", or "our"). If you have any
-      questions about this policy, you can contact us at
-      <a href="mailto:tend.budget.app@outlook.com">tend.budget.app@outlook.com</a>.
+      Tend is a personal envelope-budgeting app operated by <strong>Tend Budgeting Pty Ltd</strong>
+      (ABN 88 699 050 881) ("we", "us", or "our"). If you have any questions about this policy,
+      contact us at <a href="mailto:tend.budget.app@outlook.com">tend.budget.app@outlook.com</a>.
     </p>
 
-    <h2>2. Information We Collect</h2>
-    <p>We collect the minimum information needed to provide the app's features:</p>
-    <ul>
-      <li>
-        <strong>Account credentials</strong> — your email address and a hashed password,
-        stored locally on your device to support the login feature.
-      </li>
-      <li>
-        <strong>Budget data</strong> — envelope names, balances, transactions, and settings
-        you create inside the app. This data is stored exclusively on your device using
-        Android's local storage (AsyncStorage). It is never uploaded to any server.
-      </li>
-      <li>
-        <strong>PIN / security settings</strong> — if you choose to enable a PIN lock,
-        the PIN is stored locally on your device only.
-      </li>
-    </ul>
+    <h2>2. Open banking and our CDR role</h2>
+    <p>
+      If you choose to connect a bank account, that connection is made under Australia's
+      <strong>Consumer Data Right</strong> (CDR). Tend is a <strong>CDR Representative of
+      Fiskil Pty Ltd</strong> (ABN 89 646 260 728), an accredited data recipient
+      (accreditation number ADRBNK000246). Tend is not itself accredited.
+    </p>
+    <p>
+      This means Fiskil collects and discloses CDR data on our behalf, using the Fiskil
+      platform. You give consent directly with your bank — <strong>Tend never sees or stores
+      your banking login details</strong>. You can withdraw that consent at any time, from
+      inside the app under Settings → Data &amp; consent, or with your bank directly.
+      When you withdraw consent, we stop accessing your bank data immediately.
+    </p>
+
+    <h2>3. What we collect</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Information</th><th>Why we hold it</th><th>Where it lives</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Account details</strong> — your name and email address, and your password stored only as a secure hash</td>
+            <td>To create your account and sign you in</td>
+            <td>Our encrypted database in Australia</td>
+          </tr>
+          <tr>
+            <td><strong>Budget data</strong> — your envelopes, balances, transactions you record, and settings</td>
+            <td>So your budget is kept safe and follows you if you change device</td>
+            <td>On your device, and synced to our encrypted database in Australia</td>
+          </tr>
+          <tr>
+            <td><strong>CDR (bank) data</strong> — account balances and transaction details from banks you connect</td>
+            <td>To show your real balance and let you sort spending into envelopes</td>
+            <td><strong>Not stored.</strong> Read on demand, shown in the app, then discarded</td>
+          </tr>
+          <tr>
+            <td><strong>PIN</strong> — if you turn on the app lock</td>
+            <td>To lock the app after inactivity</td>
+            <td>Stored only on your device, never sent to us</td>
+          </tr>
+          <tr>
+            <td><strong>Technical logs</strong> — request paths, status codes and timestamps</td>
+            <td>Security monitoring and fault-finding</td>
+            <td>Kept for 7 days, then automatically deleted</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
     <p>We do <strong>not</strong> collect:</p>
     <ul>
-      <li>Location data</li>
-      <li>Contacts or call logs</li>
-      <li>Camera or microphone access</li>
+      <li>Your banking username, password, or security codes</li>
+      <li>Location data, contacts, call logs, camera or microphone access</li>
       <li>Device identifiers for advertising purposes</li>
-      <li>Any financial account numbers or bank credentials</li>
     </ul>
-
-    <h2>3. How We Use Your Information</h2>
     <p>
-      The information stored on your device is used solely to operate the app's features:
-      authenticating your login, displaying your envelopes and transactions, and
-      enforcing your PIN lock preference. We do not use your data for marketing,
-      advertising, or analytics purposes.
+      Our logs never contain request or response contents, access tokens, CDR data, or
+      your credentials.
     </p>
 
-    <h2>4. Data Storage and Security</h2>
+    <h2>4. How we use your information</h2>
     <p>
-      All your data is stored locally on your Android device. We do not operate
-      servers that receive or retain your personal or financial data. Because data
-      lives on your device, you are responsible for keeping your device secure
-      (e.g. using a screen lock). If you uninstall the app, all locally stored data
-      is permanently deleted.
+      We use your information only to run the app: signing you in, storing and syncing your
+      budget, showing your balances and transactions, sorting spending into envelopes, and
+      keeping your account secure. We only ask your bank for the data types you have
+      consented to share.
     </p>
-
-    <h2>5. Data Sharing and Third Parties</h2>
-    <p>
-      We do not sell, trade, rent, or otherwise share your personal information with
-      any third parties. The app does not currently integrate any third-party analytics,
-      advertising SDKs, or crash-reporting services that collect personal data.
-    </p>
-
-    <h2>6. Children's Privacy</h2>
-    <p>
-      Tend is not directed at children under the age of 13 (or the applicable age of
-      digital consent in your jurisdiction). We do not knowingly collect personal
-      information from children. If you believe a child has provided us with personal
-      information, please contact us so we can delete it.
-    </p>
-
-    <h2>7. Your Rights</h2>
-    <p>Because your data is stored locally on your device, you have full control over it at all times:</p>
+    <p>We do <strong>not</strong>:</p>
     <ul>
-      <li><strong>Access &amp; export</strong> — all your data is visible within the app.</li>
-      <li><strong>Deletion</strong> — use the "Reset all data" option in Settings, or simply uninstall the app, to permanently erase all stored data.</li>
-      <li><strong>Correction</strong> — you can edit or delete any envelope, transaction, or account detail directly in the app.</li>
+      <li>Sell, rent, or trade your personal or financial information</li>
+      <li>Share your data with advertisers or data brokers</li>
+      <li>Use your CDR data for marketing or advertising</li>
+      <li>Put your CDR data through any artificial-intelligence or machine-learning system</li>
+    </ul>
+
+    <h2>5. Where your data is stored</h2>
+    <p>
+      Your account and budget data are stored in an encrypted <strong>MongoDB Atlas database
+      hosted on AWS in Sydney, Australia</strong> (region ap-southeast-2). Data is encrypted
+      at rest using AES-256, and every connection to and from the app is encrypted in transit
+      using TLS 1.2 or higher. Passwords are stored only as bcrypt hashes and are never
+      recoverable in plain text.
+    </p>
+    <p>
+      <strong>Overseas disclosure.</strong> Our application server is operated by Render.com
+      in the United States (Oregon). CDR data passes through that server in transit so it can
+      be delivered to your app, but is <strong>never stored or retained there</strong>. Under
+      CDR Privacy Safeguard 8 this is an overseas disclosure, and we tell you about it here.
+      Render.com maintains SOC 2 Type II certification. Your budget database itself remains
+      in Australia.
+    </p>
+
+    <h2>6. Sharing with third parties</h2>
+    <p>We share information only with the service providers needed to run Tend:</p>
+    <ul>
+      <li><strong>Fiskil Pty Ltd</strong> — our accredited CDR partner, which connects to your bank and passes the data you consented to share.</li>
+      <li><strong>MongoDB Atlas (AWS Sydney)</strong> — hosts our encrypted database.</li>
+      <li><strong>Render.com</strong> — hosts our application server.</li>
+      <li><strong>Apple and Google</strong> — process subscription payments if you subscribe. We never see your card details.</li>
     </ul>
     <p>
-      If you are located in the European Economic Area (EEA), the United Kingdom,
-      Australia, or another jurisdiction with data-protection laws, you may also have
-      rights to data portability, restriction of processing, and the right to object.
-      Contact us at <a href="mailto:tend.budget.app@outlook.com">tend.budget.app@outlook.com</a>
-      to exercise any of these rights.
+      We may also disclose information where we are required to by law. Beyond this, we do
+      not disclose your information to anyone.
     </p>
 
-    <h2>8. Changes to This Policy</h2>
+    <h2>7. Your rights and choices</h2>
+    <ul>
+      <li><strong>See what you're sharing</strong> — Settings → Data &amp; consent shows your active bank consents.</li>
+      <li><strong>Withdraw consent</strong> — disconnect your banks at any time from the same screen. Data sharing stops immediately.</li>
+      <li><strong>Correct your data</strong> — edit or delete any envelope or transaction directly in the app.</li>
+      <li><strong>Reset your budget</strong> — "Reset all data" in Settings clears your budget while keeping your account.</li>
+      <li><strong>Delete your account</strong> — "Delete account" in Settings permanently removes your account, your budget, and everything we hold for you, and withdraws any bank consents first. This cannot be undone.</li>
+    </ul>
     <p>
-      We may update this Privacy Policy from time to time. When we do, we will update
-      the "Last updated" date at the top of this page. We encourage you to review this
-      page periodically. Continued use of the app after changes are posted constitutes
-      your acceptance of the revised policy.
+      You may also ask us to access, correct, or delete your personal information by emailing
+      <a href="mailto:tend.budget.app@outlook.com">tend.budget.app@outlook.com</a>. We handle
+      personal information in accordance with the <em>Privacy Act 1988</em> (Cth) and, for
+      bank data, the <em>Competition and Consumer (Consumer Data Right) Rules 2020</em>.
     </p>
 
-    <h2>9. Contact Us</h2>
+    <h2>8. Complaints</h2>
     <p>
-      If you have any questions, concerns, or requests regarding this Privacy Policy or
-      your data, please contact us:
+      If you are concerned about how we have handled your information, contact us first at
+      <a href="mailto:tend.budget.app@outlook.com">tend.budget.app@outlook.com</a> and we will
+      respond as quickly as we can. If you are not satisfied with our response, you can
+      complain to the Office of the Australian Information Commissioner (OAIC) at
+      <a href="https://www.oaic.gov.au" rel="noopener">oaic.gov.au</a>.
     </p>
+
+    <h2>9. Children's privacy</h2>
+    <p>
+      Tend is not directed at children under the age of 13 (or the applicable age of digital
+      consent in your jurisdiction). We do not knowingly collect personal information from
+      children. If you believe a child has provided us with personal information, please
+      contact us so we can delete it.
+    </p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will update the
+      "Last updated" date at the top of this page. If a change materially affects how we
+      handle your information, we will tell you in the app.
+    </p>
+
+    <h2>11. Contact us</h2>
     <ul>
       <li>Email: <a href="mailto:tend.budget.app@outlook.com">tend.budget.app@outlook.com</a></li>
+      <li>Tend Budgeting Pty Ltd &nbsp;·&nbsp; ABN 88 699 050 881</li>
     </ul>
 
     <footer>
-      &copy; 2025 Tend &nbsp;·&nbsp; All rights reserved
+      &copy; 2026 Tend Budgeting Pty Ltd &nbsp;·&nbsp; All rights reserved
     </footer>
 
   </div>
